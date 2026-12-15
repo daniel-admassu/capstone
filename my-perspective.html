@@ -38,6 +38,12 @@
       .annotation { margin-bottom:.75rem; }
     ul.bib { list-style:none; padding-left:0; }
     ul.bib li { padding-left:2em; text-indent:-2em; margin-bottom:.6rem; overflow-wrap:anywhere; }
+    h2, h3 { margin-bottom:-1px; }
+    h2 + p, h2 + ul, h2 + figure, h3 + p, h3 + ul, h3 + figure { margin-top:.35rem; }
+    .pager { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); }
+    .pager a { display:inline-block; padding:.55rem 1rem; border:2px solid var(--accent); border-radius:4px; text-decoration:none; font-weight:600; }
+    .pager a:hover, .pager a:focus { background:var(--accent); color:#fff; }
+    .pager .next { margin-left:auto; }
   </style>
 </head>
 <body>
@@ -69,7 +75,6 @@
         <li><a href="#finding-people">Finding People Who Know More Than I Do</a></li>
         <li><a href="#typing-commands">Typing Every Command</a></li>
         <li><a href="#schedule-reality">When the Schedule Stopped Matching Reality</a></li>
-        <li><a href="#job-prep">Preparing for the Job, Not Just the Grade</a></li>
       </ol>
     </nav>
 
@@ -114,13 +119,10 @@
 <p>I learned that I work best with short, concrete goals, but that I also need to check regularly where those weeks are taking me overall. I also learned that when I postpone something, it doesn't disappear. It comes back later and competes with everything else. Next quarter, I plan to keep weekly sprints but add a monthly check against the final deliverables, so short-term planning doesn't hide a long-term problem.</p>
     </section>
 
-    <section id="job-prep">
-      <h2>Preparing for the Job, Not Just the Grade</h2>
-<p>The career preparation assignments were the part of the course I put off the longest. In Week 8, I finally did several at once: updating my resume, writing interview questions, building a salary budget, and planning interview outfits.</p>
-<p>Updating my resume was the most surprising. I realized I hadn't included my capstone, even though it is one of my strongest networking experiences. I had been thinking of the project as schoolwork instead of as evidence of what I can do. Using Jobscan and the Career Services guides, I also learned that resumes need to be tailored to each job, using the keywords from the posting.</p>
-<p>The salary budget changed how I think about job offers. Working out the take-home pay for an $80,000 network engineer position showed me how much taxes and living costs reduce a salary, and that comparing offers by take-home pay is more useful than comparing the number in the job ad. Writing interview questions for different interviewers made me think about what I want to learn from an employer, not just what they want to learn from me.</p>
-<p>I learned that I tend to treat career preparation as something separate from my "real" work, when it actually depends on it. Each piece of this project, from the lab to this portfolio, is something I can show an employer. I am now approaching the rest of the capstone with that in mind: building it well enough that I would be proud to walk an interviewer through it.</p>
-    </section>
+    <nav class="pager" aria-label="Previous and next page">
+      <a class="prev" href="developers-perspective.html">&larr; Previous: Developer's Perspective</a>
+      <a class="next" href="annotated-bibliography.html">Next: Annotated Bibliography &rarr;</a>
+    </nav>
   </main>
 
   <footer>
